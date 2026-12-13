@@ -1,0 +1,8 @@
+streamlit>=1.68.0
+plotly>=7.2.0
+statsmodels>=0.15.0
+pandas>=3.0.5
+numpy>=2.5.3
+streamlit-antd-components>=0.3.2
+streamlit-shadcn-ui>=1.6.0
+streamlit-extras>=1.6.0
